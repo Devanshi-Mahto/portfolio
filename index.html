@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devanshi Mahto | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <!-- <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet"> -->
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header id="navbar">
+    <nav>
+      <h2 class="logo">Devanshi<span>Mahto</span></h2>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-content" data-animate="fade-up">
+        <div class="hero-left">
+            <h1>Hi, I'm <span>Devanshi Mahto</span></h1>
+            <h3 class="typing-text">Aspiring <span id="typed-text"></span></h3>
+
+            <p> Pursuing B.Tech in Computer Science & Engineering at IIT Indore</p>
+            <p>Passionate about Machine Learning, Web Development, and AI </p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+        <div class="hero-right">
+            <img src="devanshi.jpg" alt="Devanshi Mahto" class="hero-img">
+        </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about" data-animate="fade-up">
+    <h2>About Me</h2>
+    <p>passionate about building impactful digital products and solving real-world problems through code.
+I enjoy exploring web development, machine learning, and open-source projects, and I love bringing ideas to life with clean, user-friendly designs.
+Currently, I’m working on projects like a Smartcity Database Management System and a Multilingual OCR system.
+I’m constantly learning and looking for opportunities to collaborate, contribute to open source, and grow as a developer.
+    </p>
+    <p>Outside of tech, I love travelling, journaling, photography, painting, and making portraits.</p>
+
+           <ul class="info">
+      <li><strong>Email:</strong> <a href="mailto:mahtodevanshi@gmail.com">mahtodevanshi@gmail.com</a></li>
+      <li><strong>GitHub:</strong> <a href="https://github.com/Devanshi-Mahto" target="_blank">github.com/Devanshi-Mahto</a></li>
+      <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/devanshi-mahto-410212323/" target="_blank">linkedin.com/in/devanshi-mahto</a></li>
+      <li><strong>Education:</strong> B.Tech CSE, IIT Indore </li>
+    </ul>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="skills" data-animate="fade-up">
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="skill" data-animate="zoom-in"><h3>Programming</h3><p>C, C++, Python, JavaScript</p></div>
+      <div class="skill" data-animate="zoom-in"><h3>Tools & Technologies</h3><p>Git, GitHub, HTML, CSS, VS Code</p></div>
+      <div class="skill" data-animate="zoom-in"><h3>Libraries & Frameworks</h3><p>NumPy, Pandas, Scikit-learn, TensorFlow, Matplotlib</p></div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="projects" data-animate="fade-up">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project" data-animate="zoom-in">
+        <h3>Weather App</h3>
+        <p>Developed a responsive web application fetching live weather data using OpenWeatherMap API with error handling.</p>
+        <p><strong>Tech Stack:</strong> HTML, CSS, JavaScript</p>
+        <a href="https://github.com/Devanshi-Mahto/weather-a.git" target="_blank">View Project</a>
+      </div>
+
+      <div class="project" data-animate="zoom-in">
+        <h3>Tic Tac Toe Game</h3>
+        <p>Interactive in-browser game with win-checking, turn tracking, and animations.</p>
+        <p><strong>Tech Stack:</strong> HTML, CSS, JavaScript</p>
+        <a href="https://github.com/Devanshi-Mahto/Tic-Tac-Toe-game.git" target="_blank">View Project</a>
+      </div>
+
+      <div class="project" data-animate="zoom-in">
+        <h3>RLTradingStrategist</h3>
+        <p>Reinforcement Learning-based crypto trading bot using PPO and XGBoost.</p>
+        <p><strong>Tech Stack:</strong> Python, Stable-Baselines3, FastAPI</p>
+      </div>
+
+      <div class="project" data-animate="zoom-in">
+        <h3>SmartCity DBMS</h3>
+        <p>Centralized platform for city administration and citizen services with multi-user roles.</p>
+        <p><strong>Tech Stack:</strong> Node.js, Express.js, MySQL, Bootstrap</p>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact" data-animate="fade-up">
+    <h2>Contact Me</h2>
+    <p>Feel free to reach out if you’d like to collaborate or discuss interesting tech projects!</p>
+    <form action="https://formspree.io/f/mzzbzzyr" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="_replyto" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Devanshi Mahto | Built with ❤️ using HTML, CSS & JS</p>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>
